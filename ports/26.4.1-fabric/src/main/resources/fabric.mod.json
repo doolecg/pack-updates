@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "packupdates",
+  "version": "${version}",
+  "name": "Pack Updates",
+  "description": "Tells players when a newer version of their modpack is out, with a button to get it.",
+  "authors": ["doolecg"],
+  "license": "MIT",
+  "icon": "packupdates_icon.png",
+  "environment": "client",
+  "mixins": ["packupdates.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=25"
+  }
+}

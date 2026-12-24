@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+
+[[mods]]
+modId="packupdates"
+version="${version}"
+displayName="Pack Updates"
+authors="doolecg"
+iconFile="packupdates_icon.png"
+description='''Tells players when a newer version of their modpack is out, with a button to get it.'''
+
+[[mixins]]
+config="packupdates.mixins.json"
+
+[[dependencies.packupdates]]
+    modId="minecraft"
+    type="required"
+    versionRange="[${minecraft_version}]"
+    ordering="NONE"
+    side="CLIENT"
