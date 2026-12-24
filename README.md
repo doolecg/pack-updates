@@ -1,16 +1,23 @@
-# Pack Updates
+<h1 align="center"><a href="https://www.curseforge.com/minecraft/mc-mods/pack-updates"><img src="media/banner.png" alt="Pack Updates"></a></h1>
 
-Tells players when a newer version of their modpack is out: a button on the title screen and one chat line, both with a link to the download page. For pack authors to put in their pack.
+<p align="center">For modpack authors. Tells players when a newer version of your pack is out, and where to get it.</p>
 
-- An `Update available: 1.5.0` button in the top left of the title screen. It opens the download page, after asking.
-- One chat line with a link, the first time the player is in a world after the update was found. Once per launch.
-- Checks Modrinth, CurseForge, or a small text or JSON file you host.
-- CurseForge needs no API key. The project is read through the free cfwidget mirror, and the version is taken from the file name.
-- Understands normal version numbers: `1.10.0` is newer than `1.9.2`, and `2.1.5b` is newer than `2.1.5`.
+<p align="center">
+<a href="https://www.curseforge.com/minecraft/mc-mods/pack-updates"><img src="https://img.shields.io/curseforge/dt/1855776?style=flat-square&label=downloads&labelColor=0f1113&color=C9A800" alt="Downloads on CurseForge"></a>
+<a href="https://www.curseforge.com/minecraft/mc-mods/pack-updates/files"><img src="https://img.shields.io/badge/Minecraft-26.4.1-C9A800?style=flat-square&labelColor=0f1113" alt="Minecraft 26.4.1"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-C9A800?style=flat-square&labelColor=0f1113" alt="MIT licence"></a>
+</p>
+
+## What you get
+
+- An `Update available` button in the top left of the title screen. It opens the download page, after asking.
+- One chat line with a link, the first time the player is in a world after the update was found.
+
+  ![The chat line](media/chat-line.png)
+
+- Checks Modrinth, CurseForge, or a small text or JSON file you host. CurseForge needs no API key.
+- Understands version numbers: `1.10.0` is newer than `1.9.2`, and `2.1.5b` is newer than `2.1.5`.
 - One check per launch, in the background. It sends no player data. Without a connection nothing is shown.
-- Client-side only: no other mods needed, nothing needed on the server.
-
-This source builds the NeoForge jar for Minecraft 26.4.1. The Fabric jar is built from the same source in `ports/26.4.1-fabric`.
 
 ## Setting it up in a pack
 
@@ -41,7 +48,8 @@ Edit `config/packupdates.json`, then restart the game. If the file cannot be rea
 | `chatOnJoin` | `true` | The chat line. |
 | `timeoutSeconds` | `10` | How long to wait for an answer, from 1 to 60. |
 
-## How the newest version is found
+<details>
+<summary><b>How the newest version is found</b></summary>
 
 **Modrinth and CurseForge.** The file uploaded last counts, whatever Minecraft version it is for.
 
@@ -55,6 +63,23 @@ Edit `config/packupdates.json`, then restart the game. If the file cannot be rea
 
 **Comparing.** Versions are compared part by part. `1.2` equals `1.2.0`, a leading `v` is ignored, and `alpha`, `beta`, `pre`, `rc`, `snapshot` and `dev` come before the plain version. If either version has no number in it, any difference counts as an update.
 
+</details>
+
+## Download
+
+Get it from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/pack-updates/files). It is client-side only. No other mods are needed.
+
+| Minecraft | Fabric | NeoForge | Forge |
+| --- | :---: | :---: | :---: |
+| 26.4.1 | Yes | Yes | |
+| 26.4 | Yes | Yes | |
+| 26.3 | Yes | Yes | Yes |
+| 26.2 | Yes | Yes | Yes |
+| 26.1.2 | Yes | Yes | Yes |
+| 1.21.1 | Yes | Yes | Yes |
+
+This repository holds the source of the 26.4.1 jars, version 1.0.0.
+
 ## Building
 
 Needs JDK 25. The Minecraft and NeoForge versions are set in `gradle.properties`.
@@ -63,3 +88,7 @@ Needs JDK 25. The Minecraft and NeoForge versions are set in `gradle.properties`
     ./gradlew -p ports/26.4.1-fabric build
 
 The jars are written to `build/libs` and `ports/26.4.1-fabric/build/libs`.
+
+## Licence
+
+[MIT](LICENSE). Use it in any modpack.
