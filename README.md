@@ -6,6 +6,7 @@
 <a href="https://www.curseforge.com/minecraft/mc-mods/pack-updates"><img src="https://img.shields.io/curseforge/dt/1855776?style=flat-square&label=downloads&labelColor=0f1113&color=C9A800" alt="Downloads on CurseForge"></a>
 <a href="https://www.curseforge.com/minecraft/mc-mods/pack-updates/files"><img src="https://img.shields.io/badge/Minecraft-26.4.1-C9A800?style=flat-square&labelColor=0f1113" alt="Minecraft 26.4.1"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-C9A800?style=flat-square&labelColor=0f1113" alt="MIT licence"></a>
+<a href="https://discord.gg/2vVK69Byt2"><img src="https://img.shields.io/badge/Discord-join-C9A800?style=flat-square&labelColor=0f1113" alt="Join the Discord"></a>
 </p>
 
 ## What you get
